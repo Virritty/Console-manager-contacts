@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Консольный менеджер контактов/Консольный менеджер контактов.vcxproj" Id="23653fbc-69ae-476f-bcf8-84d99d92337e" />
+</Solution>
