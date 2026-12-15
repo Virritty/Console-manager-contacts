@@ -1,0 +1,10 @@
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+packages/
+
+contacts.txt
+contacts.txt.tmp
